@@ -1,7 +1,7 @@
 // sample app for bimble deploy test
 
-const http = require ("http")
+import http from "http";
 
 http.createServer((_, res) => {
-	res.end("helo world from bimble\n");
+		res.end("hello world from bimble\n");
 }).listen(3000) 
